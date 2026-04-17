@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+    <application
+        android:name=".ProjectHmApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PROJECT_HM"
+        android:usesCleartextTraffic="true">
+
+        <!-- Customer Activities -->
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".ForgotPasswordActivity" />
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".SignupActivity" />
+        <activity android:name=".ChoiceActivity" />
+        <activity android:name=".CleanerActivity" />
+        <activity android:name=".MechanicActivity" />
+        <activity android:name=".ElectricianActivity" />
+        <activity android:name=".CarpenterActivity" />
+        <activity android:name=".ACRepairActivity" />
+        <activity android:name=".PlumberActivity" />
+        <activity android:name=".BookingActivity" />
+        <activity android:name=".BookingConfirmActivity" />
+        <activity android:name=".UserProfileActivity" />
+        <activity android:name=".EditProfileActivity" />
+        <activity android:name=".ServiceListActivity" />
+        <activity android:name=".ServiceDetailActivity" />
+        <activity android:name=".BookServiceActivity" />
+
+        <!-- Provider Activities -->
+        <activity android:name=".ProviderHomeActivity" />
+        <activity android:name=".ProviderProfileActivity" />
+        <activity android:name=".ProviderLoginActivity" />
+        <activity android:name=".ProviderSignupActivity" />
+        <activity android:name=".ManageServicesActivity" />
+        <activity android:name=".MyServicesActivity" />
+        <activity android:name=".ReviewsActivity" />
+        <activity android:name=".ProviderBookingsActivity" />
+
+        <!-- Splash Launcher -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.PROJECT_HM">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

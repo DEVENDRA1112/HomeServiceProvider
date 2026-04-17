@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">PROJECT_HM</string>
+    <string name="nav_back">Back</string>
+    <string name="error_loading_services">Error loading services</string>
+    <string name="no_services_in_database">No services in database</string>
+    <string name="field_names_mismatch">Services exist but field names don\'t match.\nCheck Logcat for details.</string>
+    <string name="no_cleaner_services">No cleaner services available</string>
+
+    <!-- Provider login -->
+    <string name="provider_login_toolbar_title">Provider Login</string>
+    <string name="provider_login_heading">Service Provider Login</string>
+    <string name="provider_login_tagline">Access your provider dashboard</string>
+    <string name="provider_hint_email">Email Address</string>
+    <string name="provider_hint_password">Password</string>
+    <string name="provider_forgot_password">Forgot Password?</string>
+    <string name="provider_login_button">Login as Provider</string>
+    <string name="provider_login_progress">Logging in…</string>
+    <string name="provider_no_account_prompt">Don\'t have a provider account? </string>
+    <string name="provider_register">Register</string>
+    <string name="provider_customer_prompt">Are you a customer? </string>
+    <string name="provider_login_as_customer">Login as Customer</string>
+    <string name="provider_welcome_back">Welcome back, %1$s!</string>
+    <string name="provider_error_fetching_data">Error fetching data</string>
+
+    <!-- Booking Strings -->
+    <string name="action_accept">Accept</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_cancel">Cancel Booking</string>
+    <string name="action_start">Start Service</string>
+    <string name="action_complete">Complete</string>
+</resources>
